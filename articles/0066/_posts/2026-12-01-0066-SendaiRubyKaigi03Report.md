@@ -176,22 +176,18 @@ PicoRuby を用いた楽器を作る活動の中で、大切にした設計思�
 
 ## スポンサー LT
 
-> [!TODO] 写真を選定する
-
 休憩を挟んだあとはスポンサー LT タイムです。株式会社 mov 様・株式会社 Gaji-Labo 様に LT を発表いただきました。
 
 ![]({{base}}{{site.baseurl}}/images/0066-SendaiRubyKaigi03Report/mov.webp){: width="767px" }
 
 ![]({{base}}{{site.baseurl}}/images/0066-SendaiRubyKaigi03Report/gaji_labo.webp){: width="767px" }
 
-mov さんの LT が非常に面白く、会場が (色んな意味で) ざわついたのが印象的でした。
-
 ## メンテナンス可能な全部入りライブラリは可能なのか？　Ruby 製 xlsx ライブラリ作成の現場から
 
 * 発表者：[niku](https://x.com/niku_name)
 * 資料：非公開
 
-> [!TODO] 写真を選定する
+![]({{base}}{{site.baseurl}}/images/0066-SendaiRubyKaigi03Report/niku1.webp){: width="767px" }
 
 本カンファレンスの登壇者のなかで、唯一の仙台より北側の地域在住 (北海道) の登壇者である ディグルの niku さんによるセッションです。
 
@@ -206,11 +202,11 @@ gem のようなライブラリでは CLI ツールでの提供が多いです�
 * 発表者：[hasumikin](https://x.com/hasumikin)
 * 資料：[5 分でつくる！　Funicular on Rails チャットアプリ](https://slide.rabbit-shocker.org/authors/hasumikin/SendaiRubyKaigi03/){:target="_blank"}
 
-> [!TODO] 写真を選定する
+![]({{base}}{{site.baseurl}}/images/0066-SendaiRubyKaigi03Report/hasumikin1.webp){: width="767px" }
 
 PicoRuby 作者 / mruby & mruby/c コミッター / ANDPAD の hasumikin さんによるセッションです。
 
-PicoRuby ベースの SSR 対応 SPA フレームワーク Funicular と、 Funicular を用いたチャットアプリの構築を、デモを交えて紹介いただきました。
+PicoRuby ベースの SSR 対応 SPA フレームワーク Funicular について、 チャットアプリの構築デモを交えて紹介いただきました。
 
 アプリ自体は Bootstrap からチャットアプリデモまで本当に 5 分かからなかったという点では非常にセットアップが容易であり、 PicoRuby ベースで動くことからメモリも動作も非常に軽快で驚くパフォーマンスで、フロントエンド開発に経験がある方なら比較的理解しやすい Ruby DSL が提供されていることを紹介いただきました。
 Ruby を愛する全てのエンジニアにおける ERB や Hotwire に並ぶ、新たな Ruby ベースのフロントエンド開発基盤の選択肢に成長してほしいですね。
@@ -226,7 +222,7 @@ Ruby を愛する全てのエンジニアにおける ERB や Hotwire に並ぶ�
 * 発表者：[moro](https://x.com/moro) (諸橋 恭介)
 * 資料：非公開
 
-> [!TODO] 写真を選定する
+![]({{base}}{{site.baseurl}}/images/0066-SendaiRubyKaigi03Report/moro1.webp){: width="767px" }
 
 カンファレンスを締める最後のセッションは、 17 年前の [仙台 Ruby 会議 01](https://regional.rubykaigi.org/sendai01/) ([レポート]({{base}}{% post_url articles/0026/2009-06-30-0026-SendaiRubyKaigi01Report %})) でも講演いただいた諸橋さんによる特別講演です。
 
@@ -244,7 +240,7 @@ Ruby を愛する全てのエンジニアにおける ERB や Hotwire に並ぶ�
 
 ここで、仙台 Ruby 会議 03 のテーマである「rubyist.send(:❤️)」の種明かしが行われました。
 
-> [!TODO] ここで rubyist.send(:ai) → rubyist sendai のダジャレであることを種明かしした
+![]({{base}}{{site.baseurl}}/images/0066-SendaiRubyKaigi03Report/closinggitup.webp){: width="767px" }
 
 X や会場の反応を見るからに、気づいていた人とそうでない人が半々くらいといった印象で、会場ではどっと笑いが巻き起こっていました。
 
