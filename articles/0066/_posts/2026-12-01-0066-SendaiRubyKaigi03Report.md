@@ -99,7 +99,7 @@ ATOM Matrix v1.1 を利用した LED ディスプレイを用いた作品制作�
 * 発表者：[hsbt](https://x.com/hsbt) (柴田 博志)
 * 資料：[Ruby で学ぶ Windows システムプログラミング](https://www.hsbt.org/slide/20261121-SendaiRubyKaigi03/)
 
-![]({{base}}{{site.baseurl}}/images/0066-SendaiRubyKaigi03Report/hsbt1.webp){: width="767px" }
+![]({{base}}{{site.baseurl}}/images/0066-SendaiRubyKaigi03Report/hsbt3.webp){: width="767px" }
 
 Ruby コミッタ / ANDPAD フェローの柴田さんによるセッションです。
 
@@ -109,17 +109,21 @@ Windows で Ruby を使っている人を挙手制でアンケートを取られ
 
 Bundler の脆弱性対応版のインストール推奨のアナウンスメントもあり、業界全体がセキュリティ対応に苦慮している様子も垣間見えました。
 
-> [!NOTE] このセクションは切り出した方がいいかもしれない
-
-今回、ANDPAD さんには OMIYAGE スポンサーとして、参加者の皆様へ [「玉澤総本店」の黒砂糖まんじゅう](https://tamazawa.co.jp/kuromanjyu/) を提供いただきました (柴田さんも配布ブースに立たれていました)。ANDPAD 社内の仙台出身のメンバーからのご提案ということでしたが、仙台在住の私からしても非常に嬉しいチョイスで、日本各地を飛び回る Ruby コミュニティの皆様も満足できたと思います。改めて、ご提供ありがとうございました！
-
-## スポンサー LT
+## スポンサー LT (前半)
 
 休憩を挟んだあとはスポンサー LT タイムです。株式会社 hacomono 様・株式会社 Ruby 開発様に LT を発表いただきました。
 
+### 株式会社 hacomono
+
 ![]({{base}}{{site.baseurl}}/images/0066-SendaiRubyKaigi03Report/hacomono.webp){: width="767px" }
 
+社内で実際にあった変な Ruby コードをネタにしたクイズ LT を発表いただきました。明らかな（でもやっちゃいそうな）間違いが披露され、会場からは笑いが巻き起こっていました。最終的にはテストのような仕組みで防いでいこうという結論で締めくくられました。
+
+### 株式会社 Ruby 開発
+
 ![]({{base}}{{site.baseurl}}/images/0066-SendaiRubyKaigi03Report/ruby_dev.webp){: width="767px" }
+
+Ruby 開発さんのキャラクター、よくみますが、名前も覚えてね！という LT を披露いただきました。ちなみに、名前は「オルビィ」です。
 
 ## Building a Unified Ecosystem for ERB Development
 
@@ -180,13 +184,23 @@ PicoRuby を用いた楽器を作る活動の中で、大切にした設計思�
 
 時間の関係で一部発表内容が割愛されてしまったので、ぜひどこか別なカンファレンスで続きを聞きたい、そんな気持ちにさせられるセッションでした。
 
-## スポンサー LT
+## スポンサー LT (後半)
 
 休憩を挟んだあとはスポンサー LT タイムです。株式会社 mov 様・株式会社 Gaji-Labo 様に LT を発表いただきました。
 
+### 株式会社 mov
+
 ![]({{base}}{{site.baseurl}}/images/0066-SendaiRubyKaigi03Report/mov.webp){: width="767px" }
 
+インバウンド向けサービスを展開する mov さんらしい地理 x 自然言語処理 x 検索をネタにした LT を発表いただきました。「東京都府中市」に「京都府」がある問題、住所を扱う開発に携わった経験のあるエンジニアなら共感を禁じ得なかったのではないでしょうか？（府中で住所に関する業務に関わっていた経験のある私にはど真ん中に突き刺さりました）
+
+自然な流れで次のスポンサー LT である Gaji-Labo さんへ繋げる面白い締め括りを披露されました。
+
+### 株式会社 Gaji-Labo
+
 ![]({{base}}{{site.baseurl}}/images/0066-SendaiRubyKaigi03Report/gaji_labo.webp){: width="767px" }
+
+登壇者である Sena さんが大好きなパーサーについて語る LT を発表いただきました。BNF を実例に、パーサーの魅力を披露いただきました。
 
 ## メンテナンス可能な全部入りライブラリは可能なのか？　Ruby 製 xlsx ライブラリ作成の現場から
 
@@ -250,6 +264,26 @@ Ruby を愛する全てのエンジニアにおける ERB や Hotwire に並ぶ�
 
 X や会場の反応を見るからに、気づいていた人とそうでない人が半々くらいといった印象で、会場ではどっと笑いが巻き起こっていました。
 
+## ロビーの様子
+
+発表が行われたホールの前室となるロビーの様子もレポートします。
+
+![]({{base}}{{site.baseurl}}/images/0066-SendaiRubyKaigi03Report/lobby1.webp){: width="767px" }
+
+![]({{base}}{{site.baseurl}}/images/0066-SendaiRubyKaigi03Report/lobby2.webp){: width="767px" }
+
+![]({{base}}{{site.baseurl}}/images/0066-SendaiRubyKaigi03Report/lobby3.webp){: width="767px" }
+
+![]({{base}}{{site.baseurl}}/images/0066-SendaiRubyKaigi03Report/lobby4.webp){: width="767px" }
+
+### OMIYAGE ブース
+
+![]({{base}}{{site.baseurl}}/images/0066-SendaiRubyKaigi03Report/andpad.webp){: width="767px" }
+
+今回、ANDPAD さんには OMIYAGE スポンサーとして、参加者の皆様へ [「玉澤総本店」の黒砂糖まんじゅう](https://tamazawa.co.jp/kuromanjyu/) を提供いただきました (発表いただいた柴田さんもブースに立たれていました)。ANDPAD 社内の仙台出身のメンバーからのご提案ということでしたが、仙台在住の私からしても非常に嬉しいチョイスで、日本各地を飛び回る Ruby コミュニティの皆様も満足できたと思います。
+
+ご提供ありがとうございました！
+
 ## アンケート結果
 
 > [!TODO] 集計間に合えば掲載する
@@ -276,8 +310,16 @@ X や会場の反応を見るからに、気づいていた人とそうでない
 
 Sendai.rb メンバー。仙台 Ruby 会議 03 実行委員。 Sendai Front-End User Group メンバー。 TSKaigi Sendai 2026 現地メンバー。
 
-RubyKaigi が 仙台で行われた 2018 年に東京から仙台へ移住。RubyKaigi 当日へルパーを経験したことで IT コミュニティ活動を始めた Web ソフトウェアエンジニア。
-
 ### 堀内 明子 ([@ho__3b](https://x.com/ho__3b))
 
 Sendai.rb メンバー。仙台 Ruby 会議 03 実行委員。
+
+## 写真撮影
+
+### m-kaiya ([@m-kaiya_](https://x.com/m_kaiya_))
+
+仙台 Ruby 会議 03 デザイナー
+
+### 太鼓 ([@taiko19xx](https://x.com/taiko19xx))
+
+仙台 Ruby 会議 03 当日スタッフ
