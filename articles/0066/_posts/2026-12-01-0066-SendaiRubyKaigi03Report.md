@@ -319,6 +319,6 @@ Sendai.rb メンバー。仙台 Ruby 会議 03 実行委員。
 
 仙台 Ruby 会議 03 デザイナー
 
-### 太鼓 ([@taiko19xx](https://x.com/taiko19xx))
+### 木村 俊彦 / 太鼓 ([@taiko19xx](https://x.com/taiko19xx))
 
 仙台 Ruby 会議 03 当日スタッフ
