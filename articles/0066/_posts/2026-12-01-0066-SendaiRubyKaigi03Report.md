@@ -3,7 +3,7 @@ layout: post
 title: RegionalRubyKaigi レポート (NUM) 仙台 Ruby 会議 03
 short_title: RegionalRubyKaigi レポート (NUM) 仙台 Ruby 会議 03
 tags: 0066 SendaiRubyKaigi03Report regionalRubyKaigi
-post_author: akagire, ho__3b
+post_author: akagire
 created_on: 2026-12-01
 ---
 {% include base.html %}
@@ -285,7 +285,15 @@ X や会場の反応を見るからに、気づいていた人とそうでない
 
 ## アンケート結果
 
-> [!TODO] 集計間に合えば掲載する
+当日に集計したアンケート結果の一部を共有します。
+
+#### 本イベントを何で知りましたか？
+
+![]({{base}}{{site.baseurl}}/images/0066-SendaiRubyKaigi03Report/survey1.webp){: width="480px" }
+
+#### どちらからのご参加ですか？
+
+![]({{base}}{{site.baseurl}}/images/0066-SendaiRubyKaigi03Report/survey2.webp){: width="480px" }
 
 ## 謝辞
 
@@ -308,6 +316,8 @@ X や会場の反応を見るからに、気づいていた人とそうでない
 ### 江口 拓弥 / しぃる ([@\_akagire\_](https://x.com/_akagire_))
 
 Sendai.rb メンバー。仙台 Ruby 会議 03 実行委員。 Sendai Front-End User Group メンバー。 TSKaigi Sendai 2026 現地メンバー。
+
+## アンケート集計
 
 ### 堀内 明子 ([@ho__3b](https://x.com/ho__3b))
 
